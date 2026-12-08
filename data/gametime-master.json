@@ -4420,7 +4420,7 @@
       "disable_trades": 0,
       "draft_rounds": 3,
       "faab_suggestions": 0,
-      "last_report": 12,
+      "last_report": 13,
       "last_scored_leg": 13,
       "league_average_match": 0,
       "leg": 13,
@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-08T08:24:09Z",
-    "source_fingerprint": "bc4a2b549881a24abbd7585a1c82cd620ad6884b15169f2b35be9aaf0862376c"
+    "last_changed_at": "2026-12-08T20:43:11Z",
+    "source_fingerprint": "7fa303fc7815f12a523f3ac713b73097cccc4d2eadddf235cbbd057ca29963be"
   },
   "teams": [
     {
@@ -4507,7 +4507,6 @@
       "player_ids": [
         "11533",
         "11566",
-        "11583",
         "12495",
         "12506",
         "12512",
