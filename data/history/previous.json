@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-10T08:08:47Z",
-    "source_fingerprint": "069c9c5580b3c65b33babb0e13271e7f6f66acde81af22f3463d5c2917b5740a"
+    "last_changed_at": "2026-12-11T01:32:31Z",
+    "source_fingerprint": "32a615162162fb16000284b5cd9a3e89a317a819c9951a0742f5495bb57957f8"
   },
   "teams": [
     {
@@ -4495,7 +4495,7 @@
         "9224",
         "9228",
         "9487",
-        "PIT"
+        "JAX"
       ],
       "roster_id": 1,
       "team_name": "All Eyze On Me"
