@@ -1,6 +1,6 @@
 {
   "avatar": null,
-  "bracket_id": null,
+  "bracket_id": 1438816949164326913,
   "bracket_overrides_id": null,
   "company_id": null,
   "draft_id": "1396356110490824704",
@@ -10,13 +10,13 @@
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
-  "last_message_id": "1438512369385893888",
+  "last_message_id": "1438610922804367360",
   "last_message_text_map": null,
-  "last_message_time": 1797330584430,
+  "last_message_time": 1797354081397,
   "last_pinned_message_id": null,
   "last_read_id": null,
   "league_id": "1396356110482407424",
-  "loser_bracket_id": null,
+  "loser_bracket_id": 1438816949172715520,
   "loser_bracket_overrides_id": null,
   "metadata": {
     "auto_continue": "on",
@@ -209,7 +209,7 @@
     "disable_trades": 0,
     "draft_rounds": 3,
     "faab_suggestions": 0,
-    "last_report": 13,
+    "last_report": 14,
     "last_scored_leg": 14,
     "league_average_match": 0,
     "leg": 14,
@@ -251,6 +251,6 @@
   },
   "shard": 437,
   "sport": "nfl",
-  "status": "in_season",
+  "status": "post_season",
   "total_rosters": 10
 }

@@ -4420,7 +4420,7 @@
       "disable_trades": 0,
       "draft_rounds": 3,
       "faab_suggestions": 0,
-      "last_report": 13,
+      "last_report": 14,
       "last_scored_leg": 14,
       "league_average_match": 0,
       "leg": 14,
@@ -4460,7 +4460,7 @@
       "waiver_day_of_week": 2,
       "waiver_type": 0
     },
-    "status": "in_season"
+    "status": "post_season"
   },
   "schema_version": 1,
   "source": {
@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-15T15:47:37Z",
-    "source_fingerprint": "ada16e2d2ed985975f64c703c451c3ce774c62443c7f11208a0e7d81695ec1c6"
+    "last_changed_at": "2026-12-16T07:31:13Z",
+    "source_fingerprint": "3df89d1741c11a84a77c33656f0dee416453ca79fc454a77a438a806b186edf3"
   },
   "teams": [
     {
