@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-16T18:19:21Z",
-    "source_fingerprint": "f7a4e96a3183e569108aeac2d4e888add23cec8104372377da11491ade8f96ca"
+    "last_changed_at": "2026-12-17T18:38:08Z",
+    "source_fingerprint": "efdee0f755706efdaff875871444b1a661a90b2772be36d363fc1e3e5387d48e"
   },
   "teams": [
     {
@@ -4556,13 +4556,12 @@
       "manager": "cmcdan",
       "owner_user_id": "381483251186798592",
       "player_ids": [
-        "11603",
         "11604",
         "1166",
         "11786",
         "12481",
+        "12787",
         "13345",
-        "6130",
         "6794",
         "8138",
         "8146",
@@ -4571,6 +4570,7 @@
         "9753",
         "9758",
         "DEN",
+        "HOU",
         "KC"
       ],
       "roster_id": 4,
