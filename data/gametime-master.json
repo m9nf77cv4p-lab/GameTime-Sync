@@ -4421,7 +4421,7 @@
       "draft_rounds": 3,
       "faab_suggestions": 0,
       "last_report": 14,
-      "last_scored_leg": 14,
+      "last_scored_leg": 15,
       "league_average_match": 0,
       "leg": 15,
       "max_keepers": 1,
@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-19T20:30:34Z",
-    "source_fingerprint": "c93703608bf0c25cf6f964ce0c79175e01f194bce224b99ae0c80c1d25b296e3"
+    "last_changed_at": "2026-12-22T11:30:55Z",
+    "source_fingerprint": "ce55df893bdd8a2ccedc9ac6261edc96d6a9da347040b1e6fd6e34c797512b18"
   },
   "teams": [
     {

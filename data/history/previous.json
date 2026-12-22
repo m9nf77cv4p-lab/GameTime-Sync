@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-18T22:31:10Z",
-    "source_fingerprint": "7299570e22364a415661e072c4890175b359448d7f81bfa7ab8cfaf05d65f799"
+    "last_changed_at": "2026-12-19T20:30:34Z",
+    "source_fingerprint": "c93703608bf0c25cf6f964ce0c79175e01f194bce224b99ae0c80c1d25b296e3"
   },
   "teams": [
     {
@@ -4709,7 +4709,6 @@
       "manager": "Micknuggets24",
       "owner_user_id": "738615497108680704",
       "player_ids": [
-        "11834",
         "12492",
         "13317",
         "1466",
@@ -4725,6 +4724,7 @@
         "8150",
         "9754",
         "9997",
+        "GB",
         "LAR"
       ],
       "roster_id": 10,
