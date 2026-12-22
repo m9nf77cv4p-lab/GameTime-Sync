@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T11:30:55Z",
-    "source_fingerprint": "ce55df893bdd8a2ccedc9ac6261edc96d6a9da347040b1e6fd6e34c797512b18"
+    "last_changed_at": "2026-12-22T18:13:36Z",
+    "source_fingerprint": "63d8e7377a44707d2684e04046e02784e7fed4e6980b7e50680c3ca2ecce0cf0"
   },
   "teams": [
     {
@@ -4717,7 +4717,6 @@
         "4034",
         "4147",
         "4984",
-        "5859",
         "7525",
         "7611",
         "7694",
