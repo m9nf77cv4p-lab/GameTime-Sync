@@ -4423,7 +4423,7 @@
       "last_report": 14,
       "last_scored_leg": 15,
       "league_average_match": 0,
-      "leg": 15,
+      "leg": 16,
       "max_keepers": 1,
       "max_subs": 0,
       "num_teams": 10,
@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T18:13:36Z",
-    "source_fingerprint": "63d8e7377a44707d2684e04046e02784e7fed4e6980b7e50680c3ca2ecce0cf0"
+    "last_changed_at": "2026-12-23T10:38:47Z",
+    "source_fingerprint": "79649f0a4c634ea2f099786d87b4455d189fbe2d1bea64a4378029344d7d0922"
   },
   "teams": [
     {
@@ -4560,8 +4560,8 @@
         "1166",
         "11786",
         "12481",
-        "12787",
         "13345",
+        "13670",
         "6794",
         "8138",
         "8146",
@@ -4582,7 +4582,6 @@
       "owner_user_id": "736434967562858496",
       "player_ids": [
         "11635",
-        "12185",
         "12489",
         "12522",
         "13296",
@@ -4591,6 +4590,7 @@
         "5844",
         "6803",
         "7523",
+        "7839",
         "8131",
         "8144",
         "8151",
