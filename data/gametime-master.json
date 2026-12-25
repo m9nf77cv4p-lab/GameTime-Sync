@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-24T02:39:44Z",
-    "source_fingerprint": "1a753cdeb4e140b8e47b708e4ce50bdf383ea57e40e3818018160c8568150d69"
+    "last_changed_at": "2026-12-25T01:51:02Z",
+    "source_fingerprint": "f1b2364d544f4479a5acde60ce255770761ec49eb0bacdbb642be6abcd919997"
   },
   "teams": [
     {
@@ -4709,18 +4709,18 @@
       "owner_user_id": "738615497108680704",
       "player_ids": [
         "12492",
-        "13317",
         "1466",
+        "1479",
         "2216",
         "3451",
         "4034",
         "4147",
         "4984",
+        "7002",
         "7525",
         "7611",
         "7694",
         "8150",
-        "9754",
         "9997",
         "LAC",
         "LAR"

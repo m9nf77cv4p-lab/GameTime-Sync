@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-23T22:10:08Z",
-    "source_fingerprint": "e778f2b83e589131141ef32af6c7a63a4d717fcc64b2eb5c78d323391fc7c8b7"
+    "last_changed_at": "2026-12-24T02:39:44Z",
+    "source_fingerprint": "1a753cdeb4e140b8e47b708e4ce50bdf383ea57e40e3818018160c8568150d69"
   },
   "teams": [
     {
@@ -4613,15 +4613,15 @@
         "12518",
         "12527",
         "12533",
+        "13297",
         "13337",
         "2133",
         "3163",
-        "5119",
+        "6083",
         "7588",
         "9488",
         "9756",
-        "NO",
-        "PIT"
+        "NO"
       ],
       "roster_id": 6,
       "team_name": "RB Graveyard🪦"
