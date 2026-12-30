@@ -4423,7 +4423,7 @@
       "last_report": 14,
       "last_scored_leg": 16,
       "league_average_match": 0,
-      "leg": 16,
+      "leg": 17,
       "max_keepers": 1,
       "max_subs": 0,
       "num_teams": 10,
@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-29T12:51:06Z",
-    "source_fingerprint": "2a98c155759f8d71e80e0a865498f8cb90232014045cb0eb37271604f4214d5e"
+    "last_changed_at": "2026-12-30T08:36:53Z",
+    "source_fingerprint": "25de4bc5c7b1c0e090086b6b106bd35cc86add168c7ee8c48abf94b2903a9106"
   },
   "teams": [
     {
@@ -4581,10 +4581,11 @@
       "manager": "ringdime10",
       "owner_user_id": "736434967562858496",
       "player_ids": [
+        "11562",
         "11635",
         "12489",
         "12522",
-        "13296",
+        "12718",
         "13414",
         "4983",
         "5844",
@@ -4595,7 +4596,6 @@
         "8151",
         "8408",
         "9221",
-        "9225",
         "MIN"
       ],
       "roster_id": 5,
