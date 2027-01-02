@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2027-01-02T01:25:42Z",
-    "source_fingerprint": "986c3771131de4557d17f9cad78905c60cd32d8ba1538f8b4e3ddf538541b222"
+    "last_changed_at": "2027-01-02T08:14:22Z",
+    "source_fingerprint": "70430898f83d6e974a0d47244a6b5835bf028312febfb95af77c1a5b9d6b1e57"
   },
   "teams": [
     {
@@ -4712,7 +4712,6 @@
         "12474",
         "12492",
         "13293",
-        "13296",
         "1466",
         "1479",
         "2216",
@@ -4724,7 +4723,8 @@
         "7611",
         "8150",
         "9997",
-        "LAR"
+        "LAR",
+        "PIT"
       ],
       "roster_id": 10,
       "team_name": "MickNuggets"

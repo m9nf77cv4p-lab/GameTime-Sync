@@ -4471,8 +4471,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2027-01-01T12:30:35Z",
-    "source_fingerprint": "2ce8162bd3e81b0a817e9665e94a0bd9b09ec1e1b8119da12fe64f690415bd0a"
+    "last_changed_at": "2027-01-02T01:25:42Z",
+    "source_fingerprint": "986c3771131de4557d17f9cad78905c60cd32d8ba1538f8b4e3ddf538541b222"
   },
   "teams": [
     {
@@ -4709,6 +4709,7 @@
       "owner_user_id": "738615497108680704",
       "player_ids": [
         "11199",
+        "12474",
         "12492",
         "13293",
         "13296",
